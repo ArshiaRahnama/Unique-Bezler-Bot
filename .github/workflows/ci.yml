@@ -1,0 +1,17 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { node: [18, 20, 22] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ matrix.node }}" }
+      - run: npm ci
+      - name: Syntax check + load every command
+        env: { DISCORD_TOKEN: x, DISCORD_CLIENT_ID: "1" }
+        run: |
+          for f in src/*.js src/*/*.js; do node --check "$f"; done
+          node -e "for (const f of require('fs').readdirSync('src/commands')) require('./src/commands/'+f).data.toJSON(); console.log('commands OK')"

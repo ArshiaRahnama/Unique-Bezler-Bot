@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Unique Bezler logo">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#262630"/><stop offset="0.55" stop-color="#14141A"/><stop offset="1" stop-color="#07070A"/></radialGradient>
+  <linearGradient id="gv" gradientUnits="userSpaceOnUse" x1="0" y1="208" x2="0" y2="804">
+    <stop offset="0" stop-color="#FFF3BF"/><stop offset="0.32" stop-color="#F8CB4A"/><stop offset="0.62" stop-color="#C98A1B"/><stop offset="1" stop-color="#7A4A0E"/></linearGradient>
+  <linearGradient id="gx" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="0" y2="262">
+    <stop offset="0" stop-color="#FFF0B0"/><stop offset="0.5" stop-color="#F6C440"/><stop offset="1" stop-color="#C98A1B"/></linearGradient>
+  <radialGradient id="orb" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#FFF6CC"/><stop offset="0.45" stop-color="#F8CB4A"/><stop offset="1" stop-color="#B9780F"/></radialGradient>
+  <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F8CB4A" stop-opacity="0.35"/><stop offset="1" stop-color="#F8CB4A" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9A93A"/><stop offset="0.5" stop-color="#3A2D12"/><stop offset="1" stop-color="#9A7625"/></linearGradient>
+</defs><rect width="1024" height="1024" rx="230" fill="url(#bg)"/><rect x="4" y="4" width="1016" height="1016" rx="226" fill="none" stroke="url(#bd)" stroke-width="8"/><g transform="translate(0.0 0.0) scale(1.0)">
+<circle cx="512" cy="540" r="190" fill="url(#halo)"/>
+<path d="M330 270 V560 A182 182 0 0 0 694 560 V270" fill="none" stroke="url(#gv)" stroke-width="124" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M297 300 V560 A215 215 0 0 0 424 756" fill="none" stroke="#fff" stroke-opacity="0.42" stroke-width="12" stroke-linecap="round"/>
+<path d="M723 298 V378" fill="none" stroke="#fff" stroke-opacity="0.42" stroke-width="12" stroke-linecap="round"/>
+<circle cx="512" cy="540" r="104" fill="none" stroke="#F8CB4A" stroke-opacity="0.22" stroke-width="6"/>
+<circle cx="512" cy="540" r="72" fill="none" stroke="#F8CB4A" stroke-opacity="0.5" stroke-width="7"/>
+<circle cx="512" cy="540" r="40" fill="url(#orb)"/>
+<circle cx="500" cy="527" r="11" fill="#fff" fill-opacity="0.75"/>
+<path d="M772 162 L858 248 M858 162 L772 248" fill="none" stroke="url(#gx)" stroke-width="36" stroke-linecap="round"/>
+</g></svg>
